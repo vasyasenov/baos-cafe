@@ -1,0 +1,9 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync,existsSync} from 'node:fs';
+import {menuHTML,status,ALL} from '../render.js';
+const d=JSON.parse(readFileSync('content.json')),items=d.menu.flatMap(s=>s.items),P=['index','menu','events','story','contact'];
+test('prices and allergen letters are valid',()=>{for(const x of items){for(const y of [x,...(x.x||[])]){if(y.p!==undefined)assert.match(y.p,/^\+?\d+\.\d{2}$/,y.n);for(const k of y.a||'')assert.ok(ALL[k],y.n+k)}}});
+test('both languages show every item and price',()=>{for(const l of ['de','en']){const h=menuHTML(d,l);for(const x of items)if(x.p&&x.p!=='0.00')assert.ok(h.includes(`<span class="p">${x.p}</span>`),x.n)}});
+test('English has a translation for every German description',()=>{for(const x of items)if(x.d&&!x.den)assert.fail(x.n)});
+test('hidden items disappear and input is escaped',()=>{const c=structuredClone(d);c.menu[0].items[0].off=true;c.menu[0].items[1].n='<b>x';const h=menuHTML(c,'de');assert.ok(!h.includes('edamame mit'));assert.ok(h.includes('&lt;b&gt;x'))});
+test('open status uses Frankfurt time, summer and winter',()=>{const s=t=>status(d.hours,'en',new Date(t));assert.equal(s('2026-12-28T08:00:00Z').open,false);assert.equal(s('2026-12-28T08:31:00Z').open,true);assert.match(s('2026-12-28T15:30:00Z').text,/kitchen is closed/);assert.equal(s('2026-12-28T17:00:00Z').open,false);assert.equal(s('2026-07-01T07:31:00Z').open,true)});
+test('built pages: title, description, language links, local files exist',()=>{for(const l of ['','en/'])for(const p of P){const h=readFileSync(l+p+'.html','utf8');assert.match(h,/<title>.{20,75}<\/title>/);assert.match(h,/name="description"/);assert.equal((h.match(/hreflang="(de|en)" href="https/g)||[]).length,2);assert.equal((h.match(/<h1/g)||[]).length,1);assert.ok(!h.includes('{r}'));for(const[,u]of h.matchAll(/(?:src|href)="(?!https?:|mailto:|#)([^"#]+)/g))assert.ok(existsSync(l+u),l+p+' '+u)}});

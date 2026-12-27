@@ -1,0 +1,50 @@
+{"hours":{"open":"09:30","close":"18:00","kitchen":"16:00"},
+"menu":[
+{"id":"snacks","t":"snacks","g":"food","note":{"de":"auch nach küchenschluss","en":"also after the kitchen closes"},"items":[
+{"n":"edamame mit salzflocken","en":"edamame with sea salt flakes","p":"5.40","a":"f"},
+{"n":"oliven","en":"olives","p":"4.50","a":""},
+{"n":"trüffel nuss mix","en":"truffle nut mix","p":"3.50","a":"h"},
+{"n":"gegrillte sauerteig-sticks","en":"grilled sourdough sticks","d":"tofulabneh, salzflocken, chilli crisp, karamellisierte tomaten","den":"tofu labneh, sea salt flakes, chilli crisp, caramelised tomatoes","p":"8.50","a":"af","x":[{"n":"für zwei","en":"for two","p":"+4.50"}]}]},
+{"id":"sweet","t":"sweet","g":"food","items":[
+{"n":"bratapfel-zimt overnight oats","en":"baked apple and cinnamon overnight oats","p":"7.90","a":"ah"},
+{"n":"veg. joghurt mit granola","en":"plant yoghurt with granola","d":"ahornsirup, chiasamen, hausgemachtes beerenkompott","den":"maple syrup, chia seeds, homemade berry compote","p":"6.90","a":"ah"},
+{"n":"bao's lotus pancakes","d":"hausgemachtes beerenkompott, lotuscreme, lotus crumble, heidelbeeren","den":"homemade berry compote, lotus cream, lotus crumble, blueberries","p":"12.80","a":"a"},
+{"n":"bao's yuzu pancakes","d":"yuzu creme, matcha kokos soße, yuzu marmelade, sesamcrunch","den":"yuzu cream, matcha coconut sauce, yuzu marmalade, sesame crunch","p":"13.80","a":"ak"}]},
+{"id":"salty","t":"salty","g":"food","items":[
+{"n":"tomato no.1","d":"sauerteigbrot, karamellisierte tomaten, tofulabneh, schnittlauch, basilikum","den":"sourdough, caramelised tomatoes, tofu labneh, chives, basil","p":"12.80","a":"af"},
+{"n":"avo smash","d":"sauerteigbrot, smashed avocado, karamellisierte sonnenblumenkerne, microgreens, teriyaki soße","den":"sourdough, smashed avocado, caramelised sunflower seeds, microgreens, teriyaki sauce","p":"12.80","a":"af","x":[{"n":"2 onsen eier","en":"2 onsen eggs","p":"+3.00","a":"c"}]},
+{"n":"melted bread","d":"sauerteigbrot, haussoße, geschmolzener käse, sriracha mayo, saure gurke, schnittlauch","den":"sourdough, house sauce, melted cheese, sriracha mayo, pickle, chives","a":"agf","x":[{"n":"tomato","p":"13.50"},{"n":"kimchi","p":"14.50","a":"f"},{"n":"tuna","p":"14.50","a":"d"}]},
+{"n":"bao's avo pancakes 3.0","d":"smashed avocado creme, onsen ei, parmesan, ahornsirup, karamellisierte tomaten","den":"smashed avocado cream, onsen egg, parmesan, maple syrup, caramelised tomatoes","p":"14.50","a":"agc"},
+{"n":"chú bao's","s":{"de":"chú heißt onkel","en":"chú means uncle"},"d":"sauerteigbrot, pastrami, haussoße, überbacken mit bergkäse und emmentaler, saure gurke, schnittlauch","den":"sourdough, pastrami, house sauce, baked with mountain cheese and emmental, pickle, chives","p":"15.80","a":"ag"},
+{"n":"cô bao's","s":{"de":"cô heißt tante","en":"cô means aunt"},"d":"vietnamesische tomatensoße, frühlingszwiebeln, koriander, schnittlauch, 2 onsen eier, dazu ein bao bun","den":"vietnamese tomato sauce, spring onions, coriander, chives, 2 onsen eggs, served with a bao bun","p":"14.90","a":"ac"}]},
+{"id":"extras","t":"extras","g":"food","items":[
+{"n":"brot, bao bun oder sriracha mayo","en":"bread, bao bun or sriracha mayo","p":"1.00","ask":1},
+{"n":"onsen ei, chilli crisp, kimchi, karamellisierte tomaten oder tofulabneh","en":"onsen egg, chilli crisp, kimchi, caramelised tomatoes or tofu labneh","p":"1.50","ask":1}]},
+{"id":"kaffee","t":"kaffee","ten":"coffee","g":"drinks","note":{"de":"house blend von backyard coffee","en":"house blend by backyard coffee"},"items":[
+{"n":"espresso","p":"2.70","c":"6","a":""},{"n":"doppio","p":"3.50","c":"6","a":""},{"n":"americano","p":"3.50","c":"6","a":""},{"n":"cortado","p":"3.60","c":"6","a":"g"},{"n":"cappuccino","p":"3.70","c":"6","a":"g"},{"n":"latte","p":"4.70","c":"6","a":"g"},{"n":"flat white","p":"4.20","c":"6","a":"g"},{"n":"espresso tonic","p":"4.20","c":"6, 7","a":""},{"n":"thai tea coffee","p":"5.50","c":"6, 7","a":""},{"n":"hafermilch","en":"oat milk","p":"0.00","a":"f"},{"n":"kokosmilch","en":"coconut milk","p":"0.50","a":""}]},
+{"id":"viet","t":"vietnamesischer kaffee","ten":"vietnamese coffee","g":"drinks","items":[
+{"n":"cà phê muối","s":{"de":"hais liebling","en":"hai's favourite"},"d":"vietnamesischer iced kaffee mit salzcreme","den":"vietnamese iced coffee with salted cream","p":"5.50","c":"6","a":"g"},
+{"n":"cà phê sữa","d":"vietnamesischer kaffee mit kondensmilch","den":"vietnamese coffee with condensed milk","p":"4.90","c":"6","a":"g"},
+{"n":"cà phê cốt dừa","d":"vietnamesischer kokosnuss kaffee","den":"vietnamese coconut coffee","p":"6.50","c":"6","a":"g"}]},
+{"id":"matcha","t":"matcha","g":"drinks","items":[
+{"n":"iced matcha latte","p":"5.90","c":"6","a":"g"},{"n":"iced earl grey matcha","s":{"de":"annas liebling","en":"anna's favourite"},"p":"6.90","c":"6","a":"g"},{"n":"iced strawberry matcha","p":"6.90","c":"6","a":"g"},{"n":"iced thai tea matcha","p":"6.90","c":"6","a":"g"},{"n":"iced creamy double matcha","p":"7.50","c":"6","a":"g"},{"n":"matcha tonic","p":"5.90","c":"6, 7","a":""},{"n":"matcha muối","d":"iced matcha mit salzcreme","den":"iced matcha with salted cream","p":"7.50","c":"6","a":"g"}]},
+{"id":"warm","t":"warm","g":"drinks","items":[
+{"n":"heiße schokolade","en":"hot chocolate","p":"4.90","a":"g"},{"n":"chai latte","p":"5.50","a":"g"},{"n":"beuteltee","en":"tea","p":"4.00","a":""},{"n":"infused fruit tea","d":"yuzu, zitrone, pflaume, aloe vera oder ingwer","den":"yuzu, lemon, plum, aloe vera or ginger","p":"4.90","a":""}]},
+{"id":"cold","t":"kalt","ten":"cold","g":"drinks","items":[
+{"n":"homemade limonade mit yuzu","en":"homemade yuzu lemonade","v":"0,35","p":"5.50","a":"","x":[{"n":"mit matcha","en":"with matcha","p":"+1.50"}]},
+{"n":"bao's eistee","en":"bao's iced tea","d":"earl grey und limette","den":"earl grey and lime","v":"0,35","p":"5.50","a":"","x":[{"n":"earl grey cloud","p":"+1.00"}]},
+{"n":"wasser sprudel oder still","en":"water, sparkling or still","v":"0,25","p":"3.50","a":""},
+{"n":"fritz","d":"kola, superzero, kirsche, mischmasch, anjola oder rhabarber","den":"cola, zero, cherry, mischmasch, anjola or rhubarb","v":"0,33","p":"4.40","c":"1, 6","a":""},
+{"n":"orangensaft","en":"orange juice","v":"0,35","p":"4.40","a":""},{"n":"apfelschorle","en":"apple spritzer","v":"0,33","p":"4.40","a":""},{"n":"maracujaschorle","en":"passion fruit spritzer","v":"0,33","p":"4.40","a":""},{"n":"johannesbeerschorle","en":"currant spritzer","v":"0,33","p":"4.40","a":""}]},
+{"id":"bar","t":"drinks","g":"drinks","items":[
+{"n":"bier","en":"beer","v":"0,33","p":"3.90","a":"a"},{"n":"zinos spritz","p":"8.50","c":"1, 4","a":""},{"n":"zinos spritz alkoholfrei","en":"zinos spritz, alcohol free","p":"8.50","c":"1, 4","a":""},{"n":"yuzu spritz","p":"9.50","c":"1, 4","a":""},{"n":"zinos sour","p":"9.50","c":"1, 4","a":""},{"n":"espresso martini","p":"10.50","c":"6","a":"g"},{"n":"matcha martini","p":"11.50","c":"6","a":"g"},{"n":"gin tonic oder vodka soda","en":"gin tonic or vodka soda","p":"9.50","c":"7","a":""},{"n":"saigon haiball","d":"homemade limonade mit gin oder vodka","den":"homemade lemonade with gin or vodka","p":"10.50","c":"6, 8","a":""}]},
+{"id":"wein","t":"weine","ten":"wines","g":"drinks","note":{"de":"0,2 l 7.50 · flasche 24.90","en":"0.2 l 7.50 · bottle 24.90"},"items":[
+{"n":"urban weissburgunder","d":"angelina schmücker, nahe. birne, apfel, mandel","den":"white. angelina schmücker, nahe. pear, apple, almond","a":"l"},
+{"n":"tongue pogo","d":"weiß. gipsy wines, pfalz. blüten, kräuter, feine mineralität","den":"white. gipsy wines, pfalz. blossom, herbs, fine minerality","a":"l"},
+{"n":"riesling feinherb","d":"nick köwerich, mosel. kräuter, feine fruchtsüße","den":"white. nick köwerich, mosel. herbs, gentle fruit sweetness","a":"l"},
+{"n":"horizon rosé","d":"familie negrel, provence. rosenblüte, zitruszeste, kräuter","den":"famille negrel, provence. rose petal, citrus zest, herbs","a":"l"},
+{"n":"bordeaux rouge","d":"château de l'orangerie, bordeaux. zedernholz, vanille, feine würze","den":"red. château de l'orangerie, bordeaux. cedar, vanilla, fine spice","a":"l"},
+{"n":"primitivo di manduria","d":"slvrblck gorilla, apulien. brombeere, süßholz, schwarzkirsche","den":"red. slvrblck gorilla, puglia. blackberry, liquorice, black cherry","a":"l"},
+{"n":"prosecco frizzante","d":"slvrblck gorilla, apulien. weiße blüten, holunder, perlage","den":"sparkling. slvrblck gorilla, puglia. white blossom, elderflower, fine bubbles","a":"l"},
+{"n":"japanese ume fruit","d":"pflaumenwein on ice. choya original. süß, fruchtig","den":"plum wine on ice. choya original. sweet, fruity","a":"l"}]}
+]}
